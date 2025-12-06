@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Project visual gradient orbit</title>
+  <desc id="desc">Vibrant placeholder image inspired by product storytelling.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="50%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#fb923c" />
+    </linearGradient>
+    <radialGradient id="glow" cx="60%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#fcd34d" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)" rx="48" />
+  <rect width="1200" height="800" fill="url(#glow)" rx="48" />
+  <g fill="none" stroke="#fff7ed" stroke-opacity="0.45" stroke-width="3">
+    <path d="M120 500 C260 340 520 540 740 380 C940 240 1080 340 1180 260" />
+    <path d="M120 620 C320 480 520 560 720 480 C940 380 1040 460 1160 420" />
+  </g>
+  <g fill="#fff7ed" fill-opacity="0.18">
+    <circle cx="260" cy="520" r="180" />
+    <circle cx="940" cy="260" r="160" />
+  </g>
+  <text x="80" y="140" fill="#fff7ed" font-family="'Inter', 'Segoe UI', sans-serif" font-size="42" font-weight="700" letter-spacing="1">
+    Experience Platform
+  </text>
+  <text x="80" y="190" fill="#fff7ed" font-family="'Inter', 'Segoe UI', sans-serif" font-size="20" opacity="0.8">
+    Story-driven visuals for product releases
+  </text>
+</svg>

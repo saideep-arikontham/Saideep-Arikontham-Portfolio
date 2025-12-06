@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Project visual gradient lumen</title>
+  <desc id="desc">Teal and blue gradient placeholder artwork for project thumbnails.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)" rx="48" />
+  <rect width="1200" height="800" fill="url(#glow)" rx="48" />
+  <g stroke="#e0f2fe" stroke-opacity="0.35" stroke-width="3" fill="none">
+    <path d="M180 560 C340 400 520 620 720 460 C900 320 1020 420 1140 320" />
+    <path d="M140 420 C320 260 520 360 700 240 C880 120 980 220 1140 160" />
+  </g>
+  <g fill="#cffafe" fill-opacity="0.2">
+    <circle cx="320" cy="280" r="140" />
+    <circle cx="920" cy="520" r="200" />
+  </g>
+  <text x="76" y="144" fill="#e0f2fe" font-family="'Inter', 'Segoe UI', sans-serif" font-size="42" font-weight="700" letter-spacing="1">
+    Analytics Dashboard
+  </text>
+  <text x="76" y="194" fill="#e0f2fe" font-family="'Inter', 'Segoe UI', sans-serif" font-size="20" opacity="0.8">
+    Clean, data-forward visual system
+  </text>
+</svg>
