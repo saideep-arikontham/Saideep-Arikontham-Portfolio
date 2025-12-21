@@ -55,10 +55,10 @@ export default function SkillsSection() {
                 }
                 
                 .honeycomb-item {
-                    width: 150px;
-                    height: 160px;
+                    width: 190px;
+                    height: 200px;
                     margin: 0 10px;
-                    margin-bottom: -25px; /* Adjusted for larger size */
+                    margin-bottom: -30px; /* Adjusted for larger size */
                     position: relative;
                     flex-shrink: 0;
                 }
@@ -66,37 +66,37 @@ export default function SkillsSection() {
                 /* Mobile: 2 columns (2, 1 pattern) -> Cycle 3 */
                 @media (max-width: 767px) {
                     .honeycomb-grid {
-                        width: 340px; /* 2 * 170 */
+                        width: 420px; /* 2 * 210 */
                     }
                     .honeycomb-item:nth-child(3n) {
-                        margin-left: 85px; /* Half of 170 */
-                        margin-right: 85px; /* Force wrap */
+                        margin-left: 105px; /* Half of 210 */
+                        margin-right: 105px; /* Force wrap */
                     }
                 }
 
                 /* Tablet: 4 columns (4, 3 pattern) -> Cycle 7 */
-                @media (min-width: 768px) and (max-width: 1023px) {
+                @media (min-width: 768px) and (max-width: 1279px) {
                     .honeycomb-grid {
-                        width: 680px; /* 4 * 170 */
+                        width: 840px; /* 4 * 210 */
                     }
                     .honeycomb-item:nth-child(7n + 5) {
-                        margin-left: 85px; /* Indent start of even rows */
+                        margin-left: 105px; /* Indent start of even rows */
                     }
                     .honeycomb-item:nth-child(7n + 7) {
-                        margin-right: 85px; /* Force wrap at end of even rows */
+                        margin-right: 105px; /* Force wrap at end of even rows */
                     }
                 }
 
                 /* Desktop: 6 columns (6, 5 pattern) -> Cycle 11 */
-                @media (min-width: 1024px) {
+                @media (min-width: 1280px) {
                     .honeycomb-grid {
-                        width: 1020px; /* 6 * 170 */
+                        width: 1260px; /* 6 * 210 */
                     }
                     .honeycomb-item:nth-child(11n + 7) {
-                        margin-left: 85px; /* Indent start of even rows */
+                        margin-left: 105px; /* Indent start of even rows */
                     }
                     .honeycomb-item:nth-child(11n + 11) {
-                        margin-right: 85px; /* Force wrap at end of even rows */
+                        margin-right: 105px; /* Force wrap at end of even rows */
                     }
                 }
             `}</style>
@@ -108,6 +108,26 @@ export default function SkillsSection() {
                     </h2>
                 </ScrollReveal>
 
+                <svg style={{ position: 'absolute', width: 0, height: 0 }} aria-hidden="true">
+                    <defs>
+                        <clipPath id="rounded-hexagon" clipPathUnits="objectBoundingBox">
+                            <path d="M0.55 0.025 
+                                     L0.95 0.225 
+                                     Q1 0.25 1 0.3 
+                                     L1 0.7 
+                                     Q1 0.75 0.95 0.775 
+                                     L0.55 0.975 
+                                     Q0.5 1 0.45 0.975 
+                                     L0.05 0.775 
+                                     Q0 0.75 0 0.7 
+                                     L0 0.3 
+                                     Q0 0.25 0.05 0.225 
+                                     L0.45 0.025 
+                                     Q0.5 0 0.55 0.025 Z" />
+                        </clipPath>
+                    </defs>
+                </svg>
+
                 <div className="honeycomb-grid">
                     {skills.map((skill, index) => (
                         <ScrollReveal
@@ -115,7 +135,7 @@ export default function SkillsSection() {
                             delay={index * 0.05}
                             className="honeycomb-item bg-gradient-to-br from-zinc-200 to-zinc-300 dark:from-zinc-700 dark:to-zinc-800"
                             style={{
-                                clipPath: 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)',
+                                clipPath: 'url(#rounded-hexagon)',
                             }}
                             whileHover="hover"
                             variants={{
@@ -131,7 +151,7 @@ export default function SkillsSection() {
                             <div
                                 className="absolute inset-[3px] bg-white dark:bg-zinc-900 flex flex-col items-center justify-center p-2 transition-colors duration-300"
                                 style={{
-                                    clipPath: 'polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%)',
+                                    clipPath: 'url(#rounded-hexagon)',
                                 }}
                             >
                                 {/* Hover Overlay */}

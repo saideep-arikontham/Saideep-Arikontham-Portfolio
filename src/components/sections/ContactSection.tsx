@@ -114,21 +114,14 @@ export default function ContactSection() {
             <SocialCard />
           </ScrollReveal>
 
-          <ScrollReveal delay={0.7}>
-            <div className="pt-8 border-t border-zinc-200 dark:border-[#27272a]">
-              <p className="text-zinc-600 dark:text-zinc-400 leading-relaxed transition-colors duration-300">
-                Based in San Francisco, CA. Available for remote work and
-                open to relocation for the right opportunity.
-              </p>
-            </div>
-          </ScrollReveal>
+
         </div>
 
         {/* Footer */}
         <ScrollReveal delay={0.8}>
           <div className="mt-32 pt-8 border-t border-zinc-200 dark:border-[#27272a] text-center">
             <p className="text-zinc-500 transition-colors duration-300">
-              © 2024 Saideep Arikontham. Crafted with passion and precision.
+              Based in Boston, MA. Available for remote work and open to relocation for the right opportunity.
             </p>
           </div>
         </ScrollReveal>
